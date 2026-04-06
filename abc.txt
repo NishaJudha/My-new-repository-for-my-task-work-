@@ -1,0 +1,4 @@
+!#/bin/bash
+
+echo "This is my first Hello" > script.ab
+echo "This is my second Hello" > script.cd
